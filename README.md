@@ -226,16 +226,16 @@ console.log("AM3 DEV is building the future...");
 <p align="center">
 
 <a href="https://github.com/AM3DEV">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AM3-DEV&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AM3DEV&repo=quran-app&theme=tokyonight&hide_border=true" />
 </a>
 
 <a href="https://github.com/AM3DEV">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AM3-DEV&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AM3DEV&repo=AM3DEV&theme=tokyonight&hide_border=true" />
 </a>
 
 </p>
 
-> Replace `YOUR_PROJECT_1` and `YOUR_PROJECT_2` with your real repository names.
+> Replace `quran-app` and `AM3DEV` with your real repository names.
 
 ---
 
