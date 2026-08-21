@@ -169,8 +169,8 @@ console.log("AM3 DEV is building the future...");
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AM3-DEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AM3-DEV&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AM3DEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AM3DEV&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 ---
@@ -178,7 +178,7 @@ console.log("AM3 DEV is building the future...");
 ## 🔥 Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AM3-DEV&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=AM3DEV&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -186,7 +186,7 @@ console.log("AM3 DEV is building the future...");
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AM3-DEV/AM3-DEV/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/AM3DEV/AM3DEV/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 </p>
 
 ---
@@ -194,7 +194,7 @@ console.log("AM3 DEV is building the future...");
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AM3-DEV&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
+  <img src="https://github-profile-trophy.vercel.app/?username=AM3DEV&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
 </p>
 
 ---
@@ -225,11 +225,11 @@ console.log("AM3 DEV is building the future...");
 
 <p align="center">
 
-<a href="https://github.com/AM3-DEV">
+<a href="https://github.com/AM3DEV">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=AM3-DEV&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/AM3-DEV">
+<a href="https://github.com/AM3DEV">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=AM3-DEV&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true" />
 </a>
 
@@ -243,7 +243,7 @@ console.log("AM3 DEV is building the future...");
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AM3-DEV&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AM3DEV&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
 
 </p>
 
@@ -324,7 +324,7 @@ I'm interested in creating:
 
 <p align="center">
 
-<a href="https://github.com/AM3-DEV">
+<a href="https://github.com/AM3DEV">
 <img src="https://img.shields.io/badge/GitHub-AM3%20DEV-181717?style=for-the-badge&logo=github" />
 </a>
 
