@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AM3DEV/AM3DEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>👋 Hi, I'm AM3 dev</h1>
+  <h3>Multi-Platform & Full-Stack Developer</h3>
 
-Here are some ideas to get you started:
+  <p>
+    <a href="https://github.com/your-username"><img src="https://img.shields.io/badge/Status-Available_for_Projects-brightgreen?style=for-the-badge" alt="Status"></a>
+    <a href="https://github.com/your-username"><img src="https://img.shields.io/badge/Focus-iOS_%7C_Windows_%7C_Web-blue?style=for-the-badge" alt="Focus"></a>
+  </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### 🚀 About Me
+
+```json
+{
+  "developer": {
+    "name": "AM3 dev",
+    "role": "Multi-Platform & Full-Stack Developer",
+    "location": "Morocco 🇲🇦",
+    "status": "Open for Freelance & Custom Builds",
+    "bio": "Building high-performance iOS applications, Windows software, and modern web solutions with a focus on clean code and custom UI/UX."
+  },
+  "expertise": [
+    "iOS Application Development",
+    "Windows Desktop Tools & Applications",
+    "Full-Stack Web Development & Portals",
+    "Custom UI/UX & System Integrations"
+  ]
+}
